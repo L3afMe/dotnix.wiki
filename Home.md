@@ -1,1 +1,5 @@
-Welcome to the dotnix wiki!
+# L3af's NixOS flake configuration
+
+## Table of contents
+
+## [Modules](/modules)
