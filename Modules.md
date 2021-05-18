@@ -5,9 +5,8 @@
 All home-manager and system program configuration parts are exported and can be imported on a per program config.<br/>
 Most modules include the option to pass a specific config attribute set which can be used to customize certain parts so that you aren't locked into the exact same config, the specification for these can be found under each module information.
 
-## Arguments
+## Generic Arguments
 
-These are generic arguments which can be passed to any module.<br/>
 These won't be specified in each specific module as they're always the same.
 
 |         Name          |   Type    | Required  |
