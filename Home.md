@@ -2,4 +2,4 @@
 
 ## Table of contents
 
-#### [Modules](../modules)
+#### [Modules](./modules)
