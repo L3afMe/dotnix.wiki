@@ -1,2 +1,4 @@
 - [Home](./)
   - [Modules](./modules)
+    - [Home Manager](./modules-home-manager)
+    - [System](./modules-system)
